@@ -30,7 +30,7 @@ const App: React.FC = () => {
 
 		try {
 			const response = await fetch(
-				"http://localhost:5050/api/generate-stream",
+				"https://gpt-backend-production-3ae4.up.railway.app/api/generate-stream",
 				{
 					method: "POST",
 					headers: { "Content-Type": "application/json" },
